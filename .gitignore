@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Model checkpoints
+checkpoints/
+
+# Experiment outputs
+results/
+test_results/
+analysis_results/
+
+# Training logs
+*.log
+
+# Environment files
+.env
+.env.local
+
+# IDE files
+.vscode/
+.idea/
